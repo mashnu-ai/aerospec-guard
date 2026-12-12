@@ -1,0 +1,8 @@
+{
+  "name": "AeroSpec-Guard",
+  "description": "Aerospace Actuation Engineering & Export-Control GenAI Copilot with Hybrid RAG, ITAR Policy Guardrails, Agentic Concession Triage, DO-178C Verification, and Observability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
